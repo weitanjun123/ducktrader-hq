@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Ghosted Their Data? — data.gov.sg freshness</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦥</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#24272d;--bg2:#121316;--gold:#d4af37;--gold2:#f3d36b;--white:#f4f1ea;--mute:#9a968c;--line:#2e3138;--red:#e0524a;--green:#5fbf7a;--card:#1a1c21}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:radial-gradient(120% 80% at 50% 0%,var(--bg1),var(--bg2) 70%);background-color:var(--bg2);color:var(--white);font-family:Oswald,system-ui,sans-serif;min-height:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 16px 60px}
+a{color:var(--gold2)}
+.back{font-size:13px;color:var(--mute);text-decoration:none}
+h1{font-family:"Bebas Neue";font-weight:400;font-size:clamp(40px,7vw,64px);letter-spacing:2px;line-height:.95;color:var(--gold2);text-shadow:0 2px 0 #6b5414;margin-top:8px}
+h2{font-family:"Bebas Neue";font-weight:400;font-size:30px;letter-spacing:1.5px;color:var(--gold);margin:34px 0 10px}
+.sub{color:var(--mute);font-size:15px;margin-top:6px;max-width:760px;line-height:1.45}
+.sub b{color:var(--white);font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat .v{font-family:"Bebas Neue";font-size:36px;color:var(--white);line-height:1}
+.stat .v.r{color:var(--red)} .stat .v.g{color:var(--gold2)}
+.stat .l{font-size:12px;color:var(--mute);margin-top:4px;letter-spacing:.3px}
+.board{display:grid;gap:8px}
+.rk{display:grid;grid-template-columns:44px 1fr 120px;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.rk .n{font-family:"Bebas Neue";font-size:34px;color:var(--gold);text-align:center}
+.rk:nth-child(1){border-color:var(--red);box-shadow:0 0 22px #e0524a33}
+.rk .ag{font-size:16px;font-weight:500}
+.rk .why{font-size:12.5px;color:var(--mute);margin-top:2px}
+.bar{height:8px;background:#2a2d33;border-radius:5px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#8a2a24,var(--red))}
+.rk .pct{font-family:"Bebas Neue";font-size:34px;color:var(--red);text-align:right;line-height:1}
+.rk .pct small{display:block;font-family:Oswald;font-size:11px;color:var(--mute)}
+.heroes{display:flex;flex-wrap:wrap;gap:8px}
+.hero{background:#15241a;border:1px solid #2c5a3a;border-radius:999px;padding:6px 12px;font-size:13px}
+.hero b{color:var(--green)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+input,select{background:#0f1013;color:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-family:Oswald;font-size:14px}
+input{flex:1;min-width:180px}
+.tw{overflow:auto;border:1px solid var(--line);border-radius:12px;max-height:620px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{position:sticky;top:0;background:#0f1013;color:var(--gold);font-weight:500;text-align:left;padding:9px 10px;cursor:pointer;white-space:nowrap;user-select:none;border-bottom:1px solid var(--line)}
+th:hover{color:var(--gold2)} th .ar{color:var(--mute);font-size:11px}
+td{padding:7px 10px;border-bottom:1px solid #22252b;vertical-align:top}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:hover td{background:#1d2026}
+.hot{color:var(--red);font-weight:500}.ok{color:var(--green)}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:5px;background:#2a2d33;color:var(--gold2)}
+.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.5;color:#d8d4ca;margin-top:10px}
+.foot{margin-top:40px;font-size:12px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px;line-height:1.6}
+.foot .brand{font-family:"Bebas Neue";font-size:24px;letter-spacing:2px;color:var(--gold)}
+@media(max-width:600px){.rk{grid-template-columns:34px 1fr 74px;gap:8px}.rk .n,.rk .pct{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="./">← DuckTrader HQ</a>
+<h1>Who Ghosted Their Data?</h1>
+<p class="sub">Every dataset on <b>data.gov.sg</b>, ranked by how long each government agency has left it untouched. Snapshot pulled from the public data.gov.sg API on <b id="snap"></b>.</p>
+<div class="stats" id="stats"></div>
+
+<h2>🦥 Laziest Agencies</h2>
+<p class="sub">Agencies with 10 or more datasets, ranked by the share they haven't updated in more than 2 years (ties go to the agency with more stale datasets).</p>
+<div class="board" id="board" style="margin-top:12px"></div>
+
+<h2>🏆 Most Diligent</h2>
+<div class="heroes" id="heroes"></div>
+
+<h2>All Agencies</h2>
+<p class="sub">Click any column header to sort.</p>
+<div class="tools" style="margin-top:10px"><input id="aq" type="search" placeholder="Filter agencies…"></div>
+<div class="tw"><table id="at"></table></div>
+
+<h2>Overdue Datasets</h2>
+<p class="sub">Datasets whose name promises a schedule (Daily, Weekly, Monthly, Quarterly, Annual) but whose newest data is long past due. Click a name to find it on data.gov.sg.</p>
+<div class="tools" style="margin-top:10px"><input id="oq" type="search" placeholder="Search datasets…"><select id="oa"><option value="">All agencies</option></select></div>
+<div class="tw"><table id="ot"></table></div>
+
+<h2>How This Was Measured</h2>
+<div class="note">
+<b>Not updated in 2+ yrs</b> uses each dataset's "last updated" date in the catalogue.<br>
+<b>Newest data age</b> is the median time since each dataset's coverage ends, so it shows how old the most recent numbers really are.<br>
+<b>Overdue</b> counts only datasets whose name says how often they update. A dataset is overdue when its newest data is more than 6 months old (Monthly), 9 months (Quarterly), 2 years (Annual), 2 months (Weekly) or 1 month (Daily). Series that are clearly finished, like historical newspapers, year ranges or COVID-era sets, are left out.<br>
+<b>Heads up:</b> <span id="sweep"></span> datasets were last touched on <b>6 Jun 2024</b>, which looks like a one-time sweep across the whole site rather than real updates. "Lazy" can also mean "moved": some series still live on SingStat or an agency's own site and were just never refreshed here.
+</div>
+
+<div class="foot">
+<div class="brand">DUCKTRADER4444</div>
+Data: data.gov.sg public datasets API (v2), snapshot <span id="snap2"></span>, 5,611 datasets. Ranking method by DuckTrader. Not an official assessment.
+</div>
+</div>
+
+<script>
+const F={A:'Annual',Q:'Quarterly',M:'Monthly',W:'Weekly',D:'Daily'};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const yrs=d=>d==null?'—':d<365?Math.round(d/30)+' mo':(d/365).toFixed(1)+' yrs';
+const days=d=>d==null?'—':d+' d';
+function sortable(table,cols,data,render){
+  let key=cols.findIndex(c=>c.def), dir=cols[key]?.def||-1;
+  function draw(){
+    const k=cols[key].k;
+    const rows=[...data()].sort((a,b)=>{let x=a[k],y=b[k];if(x==null)return 1;if(y==null)return -1;return (typeof x==='string'?x.localeCompare(y):x-y)*dir});
+    table.innerHTML='<thead><tr>'+cols.map((c,i)=>`<th data-i="${i}">${c.t} <span class="ar">${i===key?(dir>0?'▲':'▼'):''}</span></th>`).join('')+'</tr></thead><tbody>'+rows.map(render).join('')+'</tbody>';
+    table.querySelectorAll('th').forEach(th=>th.onclick=()=>{const i=+th.dataset.i;if(i===key)dir=-dir;else{key=i;dir=typeof data()[0]?.[cols[i].k]==='string'?1:-1}draw()});
+  }
+  return draw;
+}
+fetch('data-freshness.json').then(r=>r.json()).then(d=>{
+  document.getElementById('snap').textContent=document.getElementById('snap2').textContent=new Date(d.snapshot).toLocaleDateString('en-SG',{day:'numeric',month:'short',year:'numeric'});
+  const A=d.rows.map(r=>({ag:r[0],n:r[1],med:r[2],p2:r[3],p1:r[4],cov:r[5]!=null&&r[5]>=0?r[5]:null,rec:r[6],od:r[7],sw:r[8],last:r[9],odp:r[6]?Math.round(100*r[7]/r[6]):null}));
+  const O=d.od.map(o=>({ag:d.rows[o[0]][0],name:o[1],f:o[2],end:o[3],lag:o[4]}));
+  const sweep=A.reduce((s,a)=>s+a.sw,0); document.getElementById('sweep').textContent=sweep.toLocaleString();
+  const stale=A.reduce((s,a)=>s+Math.round(a.n*a.p2/100),0);
+  document.getElementById('stats').innerHTML=[
+    [d.total.toLocaleString(),'datasets on data.gov.sg',''],[A.length,'agencies',''],
+    [stale.toLocaleString(),'not updated in 2+ years','r'],[O.length,'overdue on their own schedule','r'],
+    [O[0].lag+' yrs','oldest overdue series','g']].map(s=>`<div class="stat"><div class="v ${s[2]}">${s[0]}</div><div class="l">${s[1]}</div></div>`).join('');
+  const big=A.filter(a=>a.n>=10);
+  const lazy=[...big].sort((a,b)=>b.p2-a.p2||b.n-a.n).slice(0,10);
+  document.getElementById('board').innerHTML=lazy.map((a,i)=>{
+    const w=O.filter(o=>o.ag===a.ag)[0];
+    const why=`${a.n} datasets · newest data typically ${yrs(a.cov)} old`+(a.rec?` · ${a.od}/${a.rec} recurring series overdue`:'')+(w?` · e.g. “${esc(w.name)}” stops ${w.end}`:'');
+    return `<div class="rk"><div class="n">${i+1}</div><div><div class="ag">${esc(a.ag)}</div><div class="why">${why}</div><div class="bar"><i style="width:${a.p2}%"></i></div></div><div class="pct">${a.p2}%<small>not updated 2+ yrs</small></div></div>`}).join('');
+  const hero=[...big].sort((a,b)=>a.med-b.med).slice(0,6);
+  document.getElementById('heroes').innerHTML=hero.map(a=>`<div class="hero">${esc(a.ag)} · <b>${a.med===0?'updated today':'median '+a.med+' days'}</b></div>`).join('');
+  const aq=document.getElementById('aq');
+  const drawA=sortable(document.getElementById('at'),[
+    {t:'Agency',k:'ag'},{t:'Datasets',k:'n'},{t:'Median days since update',k:'med'},{t:'Not updated 2+ yrs',k:'p2',def:-1},{t:'Not updated 1+ yr',k:'p1'},{t:'Newest data age',k:'cov'},{t:'Overdue / recurring',k:'odp'},{t:'Last activity',k:'last'}],
+    ()=>A.filter(a=>a.ag.toLowerCase().includes(aq.value.toLowerCase())),
+    a=>`<tr><td>${esc(a.ag)}</td><td class="num">${a.n.toLocaleString()}</td><td class="num">${days(a.med)}</td><td class="num ${a.p2>=50?'hot':a.p2<=10?'ok':''}">${a.p2}%</td><td class="num">${a.p1}%</td><td class="num">${yrs(a.cov)}</td><td class="num">${a.rec?`${a.od} / ${a.rec}`:'—'}</td><td class="num">${a.last}</td></tr>`);
+  aq.oninput=drawA; drawA();
+  const oq=document.getElementById('oq'), oa=document.getElementById('oa');
+  [...new Set(O.map(o=>o.ag))].sort().forEach(a=>oa.insertAdjacentHTML('beforeend',`<option>${esc(a)}</option>`));
+  const drawO=sortable(document.getElementById('ot'),[
+    {t:'Dataset',k:'name'},{t:'Agency',k:'ag'},{t:'Promised',k:'f'},{t:'Newest data',k:'end'},{t:'Data age',k:'lag',def:-1}],
+    ()=>O.filter(o=>(!oa.value||o.ag===oa.value)&&(o.name+' '+o.ag).toLowerCase().includes(oq.value.toLowerCase())),
+    o=>`<tr><td><a href="https://data.gov.sg/datasets?query=${encodeURIComponent(o.name)}" target="_blank" rel="noopener">${esc(o.name)}</a></td><td>${esc(o.ag)}</td><td><span class="tag">${F[o.f]}</span></td><td class="num">${o.end}</td><td class="num hot">${o.lag} yrs</td></tr>`);
+  oq.oninput=oa.onchange=drawO; drawO();
+});
+</script>
+</body>
+</html>

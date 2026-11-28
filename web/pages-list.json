@@ -112,6 +112,17 @@
    "updated_at": "2026-11-19T03:10:00Z",
    "subpages": [],
    "online": true
+  },
+  {
+   "repo": "data-freshness",
+   "url": "https://weitanjun123.github.io/ducktrader-hq/data-freshness.html",
+   "repo_url": "https://github.com/weitanjun123/ducktrader-hq",
+   "name": "Who Ghosted Their Data?",
+   "icon": "🦥",
+   "description": "data.gov.sg freshness: which SG agencies stopped updating their datasets",
+   "updated_at": "2026-11-28T19:10:00Z",
+   "subpages": [],
+   "online": true
   }
  ]
 }

@@ -39,6 +39,14 @@
       "name": "Good Class Bungalow Sales",
       "icon": "🏡",
       "description": "Singapore GCB transactions from URA data, mapped by GCB area"
+    },
+    {
+      "repo": "ducktrader-hq",
+      "path": "data-freshness.html",
+      "id": "data-freshness",
+      "name": "Who Ghosted Their Data?",
+      "icon": "🦥",
+      "description": "data.gov.sg freshness: which SG agencies stopped updating their datasets"
     }
   ]
 }
