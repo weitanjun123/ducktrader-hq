@@ -12,5 +12,6 @@
   {"repo": "ducktrader-fpl", "name": "FPL Scout", "role": "Fantasy Premier League", "icon": "⚽"},
   {"repo": "sg-transit-planner", "name": "MRT Planner", "role": "Singapore MRT line planner + crowd sim", "icon": "🚇"},
   {"repo": "ducktrader-flight-bot", "name": "Flight Scout", "role": "SIN ⇄ Jeju fare watch + weekly report", "icon": "✈️"},
-  {"repo": "ducktrader-cea-champions", "name": "CEA Champions", "role": "Monthly SG property-agent ranking", "icon": "🏠"}
+  {"repo": "ducktrader-cea-champions", "name": "CEA Champions", "role": "Monthly SG property-agent ranking", "icon": "🏠"},
+  {"repo": "ecda-vacancy-map", "name": "Preschool Vacancies", "role": "ECDA childcare vacancy map data (twice daily)", "icon": "🧸"}
 ]

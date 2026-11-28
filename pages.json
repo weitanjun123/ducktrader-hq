@@ -21,6 +21,11 @@
       "name": "SG Electoral Boundaries",
       "icon": "🗳️",
       "description": "Boundaries, votes & the MRT test, GE2006–GE2025"
+    },
+    "ecda-vacancy-map": {
+      "name": "Preschool Vacancy Map",
+      "icon": "🧸",
+      "description": "Childcare & preschool centres with vacancies near any SG address, by distance, age and month"
     }
   },
   "standalone": [
