@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-18T11:28:35.695Z",
+ "generated_at": "2026-11-28T19:21:16.802Z",
  "pages": [
   {
    "repo": "ducktrader-hq",
@@ -8,7 +8,23 @@
    "name": "DuckTrader HQ",
    "icon": "🦆",
    "description": "DuckTrader HQ — Bot Office",
-   "updated_at": "2026-11-18T11:27:06Z",
+   "updated_at": "2026-11-28T19:21:04Z",
+   "subpages": [
+    {
+     "url": "https://weitanjun123.github.io/ducktrader-hq/downloads.html",
+     "title": "DuckTrader HQ — Downloads"
+    }
+   ],
+   "online": true
+  },
+  {
+   "repo": "ecda-vacancy-map",
+   "url": "https://weitanjun123.github.io/ecda-vacancy-map/",
+   "repo_url": "https://github.com/weitanjun123/ecda-vacancy-map",
+   "name": "Preschool Vacancy Map",
+   "icon": "🧸",
+   "description": "Childcare & preschool centres with vacancies near any SG address, by distance, age and month",
+   "updated_at": "2026-11-28T19:17:05Z",
    "subpages": [],
    "online": true
   },
@@ -19,7 +35,7 @@
    "name": "SG Transit Planner",
    "icon": "🚇",
    "description": "SG Transit Planner",
-   "updated_at": "2026-11-18T11:18:28Z",
+   "updated_at": "2026-11-28T03:57:00Z",
    "subpages": [
     {
      "url": "https://weitanjun123.github.io/sg-transit-planner/compare.html",
@@ -72,10 +88,6 @@
     {
      "url": "https://weitanjun123.github.io/sg-transit-planner/v1/insights.html",
      "title": "SG Transit Planner — Deep dive"
-    },
-    {
-     "url": "https://weitanjun123.github.io/sg-transit-planner/v1/map.html",
-     "title": "SG Transit Planner — Map"
     }
    ],
    "online": true
@@ -98,7 +110,7 @@
    "name": "HDB New Towns: Punggol & Sengkang vs Tengah",
    "icon": "🏘️",
    "description": "BTO start → resale prices, do new towns move together? Plus the 3-room vs 5-room profit myth",
-   "updated_at": "2026-11-18T11:18:28Z",
+   "updated_at": "2026-11-28T03:57:00Z",
    "subpages": [],
    "online": true
   },
@@ -109,7 +121,7 @@
    "name": "Good Class Bungalow Sales",
    "icon": "🏡",
    "description": "Singapore GCB transactions from URA data, mapped by GCB area",
-   "updated_at": "2026-11-19T03:10:00Z",
+   "updated_at": "2026-11-28T03:57:00Z",
    "subpages": [],
    "online": true
   },
@@ -120,7 +132,7 @@
    "name": "Who Ghosted Their Data?",
    "icon": "🦥",
    "description": "data.gov.sg freshness: which SG agencies stopped updating their datasets",
-   "updated_at": "2026-11-28T19:10:00Z",
+   "updated_at": "2026-11-28T19:21:04Z",
    "subpages": [],
    "online": true
   }
