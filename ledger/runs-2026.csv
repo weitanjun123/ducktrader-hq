@@ -739,6 +739,313 @@ run_id,repo,bot,workflow,started_at,ended_at,seconds,conclusion,event
 45032189262,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-22T14:19:27Z,2026-11-22T18:29:41Z,15014,success,workflow_dispatch
 45051210131,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-22T17:45:19Z,2026-11-22T17:45:38Z,19,success,schedule
 45052497744,ducktrader-flight-bot,Flight Scout,Weekly flight report,2026-11-22T17:59:35Z,2026-11-22T18:00:03Z,28,success,schedule
+45055380927,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-22T18:29:37Z,2026-11-22T22:18:48Z,13751,success,workflow_dispatch
 45056237160,ducktrader-ig-bot,IG Manager,IG weekly scorecard,2026-11-22T18:38:28Z,2026-11-22T18:38:47Z,19,success,schedule
 45056260581,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-22T18:38:44Z,2026-11-22T18:39:12Z,28,success,schedule
 45065595884,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-22T20:17:30Z,2026-11-22T20:17:52Z,22,success,schedule
+45073808521,ducktrader-ig-bot,IG Manager,Daily IG insights,2026-11-22T21:44:50Z,2026-11-22T21:45:53Z,63,success,schedule
+45076090000,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-22T22:09:14Z,2026-11-22T22:10:20Z,66,success,workflow_dispatch
+45077001301,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-22T22:18:43Z,2026-11-23T02:19:04Z,14421,success,workflow_dispatch
+45099496692,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-23T02:19:00Z,2026-11-23T06:33:02Z,15242,success,workflow_dispatch
+45100575636,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-23T02:30:14Z,2026-11-23T02:30:35Z,21,success,schedule
+45101706340,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-23T02:42:09Z,2026-11-23T02:42:36Z,27,success,schedule
+45101745739,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-23T02:42:35Z,2026-11-23T02:43:27Z,52,success,dynamic
+45102412012,sg-transit-planner,MRT Planner,Data bot,2026-11-23T02:49:49Z,2026-11-23T02:51:19Z,90,success,schedule
+45102545153,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-23T02:51:16Z,2026-11-23T02:51:56Z,40,success,dynamic
+45108783341,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-23T03:55:31Z,2026-11-23T03:55:52Z,21,success,schedule
+45124841440,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-23T06:32:59Z,2026-11-23T10:19:17Z,13578,success,workflow_dispatch
+45131409822,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-23T07:29:02Z,2026-11-23T07:29:31Z,29,success,schedule
+45131465547,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-23T07:29:30Z,2026-11-23T07:30:17Z,47,success,dynamic
+45142223921,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-23T08:53:11Z,2026-11-23T08:53:31Z,20,success,schedule
+45144336497,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-23T09:08:18Z,2026-11-23T09:08:29Z,11,success,schedule
+45153537614,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-23T10:09:48Z,2026-11-23T10:11:51Z,123,success,workflow_dispatch
+45155004094,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-23T10:19:14Z,2026-11-23T14:19:53Z,14439,success,workflow_dispatch
+45193023571,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-23T14:19:48Z,2026-11-23T18:29:47Z,14999,success,workflow_dispatch
+45238987816,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-23T18:29:43Z,2026-11-23T22:17:22Z,13659,success,workflow_dispatch
+45269446340,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-23T21:25:06Z,2026-11-23T21:25:37Z,31,success,schedule
+45269531030,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-23T21:25:35Z,2026-11-23T21:26:24Z,49,success,dynamic
+45275215012,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-23T21:59:34Z,2026-11-23T21:59:56Z,22,success,schedule
+45277000100,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-23T22:10:02Z,2026-11-23T22:11:13Z,71,success,workflow_dispatch
+45278220590,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-23T22:17:19Z,2026-11-24T02:18:28Z,14469,success,workflow_dispatch
+45283867410,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-23T22:53:12Z,2026-11-23T22:53:35Z,23,success,schedule
+45299582543,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T00:44:19Z,2026-11-24T00:44:41Z,22,success,schedule
+45306759495,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-24T01:40:19Z,2026-11-24T01:41:06Z,47,success,schedule
+45311393820,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-24T02:18:25Z,2026-11-24T06:29:53Z,15088,success,workflow_dispatch
+45315673636,ducktrader-ig-bot,IG Manager,Daily IG insights,2026-11-24T02:53:54Z,2026-11-24T02:55:36Z,102,success,schedule
+45330053782,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-24T04:58:38Z,2026-11-24T04:59:02Z,24,success,schedule
+45332726537,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-24T05:21:19Z,2026-11-24T05:22:29Z,70,success,schedule
+45333308421,ducktrader-options,Options Desk,Daily options signals,2026-11-24T05:26:15Z,2026-11-24T05:26:58Z,43,failure,schedule
+45336459711,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T05:53:31Z,2026-11-24T05:53:58Z,27,success,schedule
+45337019372,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-24T05:58:28Z,2026-11-24T05:58:53Z,25,success,schedule
+45337058849,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-24T05:58:50Z,2026-11-24T05:59:36Z,46,success,dynamic
+45337910843,sg-transit-planner,MRT Planner,Data bot,2026-11-24T06:05:52Z,2026-11-24T06:07:18Z,86,success,schedule
+45338079021,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-24T06:07:15Z,2026-11-24T06:08:03Z,48,success,dynamic
+45340868744,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-24T06:29:49Z,2026-11-24T10:18:52Z,13743,success,workflow_dispatch
+45345040633,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T07:03:25Z,2026-11-24T07:03:54Z,29,success,schedule
+45368636465,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-24T09:48:11Z,2026-11-24T09:48:34Z,23,success,schedule
+45368693499,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-24T09:48:32Z,2026-11-24T09:49:23Z,51,success,dynamic
+45369949285,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-24T09:56:32Z,2026-11-24T09:56:52Z,20,success,schedule
+45370517190,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-24T10:00:13Z,2026-11-24T10:00:38Z,25,success,schedule
+45372121539,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T10:09:54Z,2026-11-24T10:13:02Z,188,success,workflow_dispatch
+45373582273,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-24T10:18:49Z,2026-11-24T14:18:54Z,14405,success,workflow_dispatch
+45375056006,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-24T10:28:02Z,2026-11-24T10:28:25Z,23,success,schedule
+45378350376,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T10:49:04Z,2026-11-24T10:49:25Z,21,success,schedule
+45379631938,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-24T10:57:24Z,2026-11-24T10:57:35Z,11,success,schedule
+45385458055,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-24T11:34:43Z,2026-11-24T11:35:44Z,61,success,workflow_dispatch
+45385462284,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-24T11:34:45Z,2026-11-24T11:35:26Z,41,success,workflow_dispatch
+45385467667,ducktrader-options,Options Desk,Daily options signals,2026-11-24T11:34:47Z,2026-11-24T11:35:23Z,36,failure,workflow_dispatch
+45403195801,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-24T13:24:58Z,2026-11-24T14:12:42Z,2864,success,workflow_dispatch
+45408924440,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-24T13:58:11Z,2026-11-24T13:58:23Z,12,success,schedule
+45411829565,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-24T14:14:13Z,2026-11-24T14:14:27Z,14,success,schedule
+45412681527,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-24T14:18:50Z,2026-11-24T18:29:13Z,15023,success,workflow_dispatch
+45460035426,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-24T18:29:08Z,2026-11-24T22:18:51Z,13783,success,workflow_dispatch
+45471580381,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-24T19:34:06Z,2026-11-24T19:34:17Z,11,success,schedule
+45472757401,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-24T19:40:49Z,2026-11-24T19:41:03Z,14,success,schedule
+45477891638,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-24T20:10:00Z,2026-11-24T20:10:27Z,27,success,schedule
+45477969486,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-24T20:10:24Z,2026-11-24T20:11:45Z,81,success,dynamic
+45482596691,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T20:36:38Z,2026-11-24T20:36:56Z,18,success,schedule
+45483230710,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-24T20:40:23Z,2026-11-24T20:40:56Z,33,success,schedule
+45483463885,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-24T20:41:45Z,2026-11-24T20:42:16Z,31,success,schedule
+45485476766,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-24T20:53:35Z,2026-11-24T20:53:53Z,18,success,schedule
+45491421667,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T21:28:18Z,2026-11-24T21:28:36Z,18,success,schedule
+45498327369,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T22:10:12Z,2026-11-24T22:11:25Z,73,success,workflow_dispatch
+45499733100,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-24T22:18:48Z,2026-11-25T02:19:08Z,14420,success,workflow_dispatch
+45505830911,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-24T22:58:31Z,2026-11-24T22:58:49Z,18,success,schedule
+45510257671,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-24T23:28:27Z,2026-11-24T23:29:06Z,39,success,schedule
+45520360759,ducktrader-ig-bot,IG Manager,Daily IG insights,2026-11-25T00:43:59Z,2026-11-25T00:44:56Z,57,success,schedule
+45532068903,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-25T02:19:04Z,2026-11-25T06:29:39Z,15035,success,workflow_dispatch
+45542022747,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-25T03:44:17Z,2026-11-25T03:44:38Z,21,success,schedule
+45545767095,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-25T04:17:31Z,2026-11-25T04:18:40Z,69,success,schedule
+45547015318,ducktrader-options,Options Desk,Daily options signals,2026-11-25T04:28:29Z,2026-11-25T04:29:03Z,34,failure,schedule
+45549602559,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-25T04:51:25Z,2026-11-25T04:51:41Z,16,success,schedule
+45549794836,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-25T04:53:13Z,2026-11-25T04:53:37Z,24,success,schedule
+45549835213,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-25T04:53:36Z,2026-11-25T04:54:15Z,39,success,dynamic
+45549915291,sg-transit-planner,MRT Planner,Data bot,2026-11-25T04:54:20Z,2026-11-25T04:56:04Z,104,success,schedule
+45550099366,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-25T04:56:03Z,2026-11-25T04:56:41Z,38,success,dynamic
+45550162165,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T04:56:39Z,2026-11-25T04:56:54Z,15,success,workflow_dispatch
+45550267669,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T04:57:41Z,2026-11-25T04:58:03Z,22,success,workflow_dispatch
+45554877153,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-25T05:37:33Z,2026-11-25T05:37:50Z,17,success,schedule
+45560992164,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-25T06:29:36Z,2026-11-25T10:18:45Z,13749,success,workflow_dispatch
+45563131773,ducktrader-breadth,Breadth Desk,Build BTC dominance history (one-off),2026-11-25T06:46:47Z,2026-11-25T06:47:33Z,46,success,workflow_dispatch
+45563288102,ducktrader-breadth,Breadth Desk,Build BTC dominance history (one-off),2026-11-25T06:48:04Z,2026-11-25T06:49:04Z,60,success,workflow_dispatch
+45575508522,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:21:07Z,2026-11-25T08:21:23Z,16,success,workflow_dispatch
+45575536711,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:21:19Z,2026-11-25T08:21:34Z,15,success,workflow_dispatch
+45575563803,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:21:31Z,2026-11-25T08:21:47Z,16,success,workflow_dispatch
+45575591213,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:21:43Z,2026-11-25T08:21:57Z,14,success,workflow_dispatch
+45575619263,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:21:55Z,2026-11-25T08:22:10Z,15,failure,workflow_dispatch
+45575629165,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:21:59Z,2026-11-25T08:22:30Z,31,failure,workflow_dispatch
+45576035247,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-25T08:24:46Z,2026-11-25T08:25:14Z,28,success,schedule
+45576097115,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-25T08:25:12Z,2026-11-25T08:25:59Z,47,success,dynamic
+45576287175,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:26:31Z,2026-11-25T08:26:48Z,17,success,workflow_dispatch
+45576338626,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:26:51Z,2026-11-25T08:27:05Z,14,success,workflow_dispatch
+45576389393,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:27:11Z,2026-11-25T08:27:24Z,13,success,workflow_dispatch
+45576427399,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:27:28Z,2026-11-25T08:27:41Z,13,success,workflow_dispatch
+45576473180,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:27:48Z,2026-11-25T08:28:02Z,14,success,workflow_dispatch
+45576523723,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:28:09Z,2026-11-25T08:28:22Z,13,success,workflow_dispatch
+45576573965,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:28:29Z,2026-11-25T08:28:45Z,16,success,workflow_dispatch
+45576625963,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:28:49Z,2026-11-25T08:29:03Z,14,success,workflow_dispatch
+45576676222,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:29:10Z,2026-11-25T08:29:23Z,13,success,workflow_dispatch
+45576723625,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:29:30Z,2026-11-25T08:29:47Z,17,success,workflow_dispatch
+45578108980,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-25T08:38:47Z,2026-11-25T08:39:05Z,18,success,schedule
+45578901633,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-25T08:44:15Z,2026-11-25T08:44:46Z,31,success,schedule
+45579658269,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:49:20Z,2026-11-25T08:49:32Z,12,success,workflow_dispatch
+45579707841,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:49:41Z,2026-11-25T08:49:55Z,14,success,workflow_dispatch
+45579758650,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:50:01Z,2026-11-25T08:50:15Z,14,success,workflow_dispatch
+45579822701,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:50:25Z,2026-11-25T08:50:37Z,12,success,workflow_dispatch
+45579875128,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:50:46Z,2026-11-25T08:50:59Z,13,success,workflow_dispatch
+45579927748,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:51:07Z,2026-11-25T08:51:19Z,12,success,workflow_dispatch
+45579965366,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:51:23Z,2026-11-25T08:51:35Z,12,success,workflow_dispatch
+45580013076,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:51:43Z,2026-11-25T08:51:55Z,12,success,workflow_dispatch
+45580052276,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-25T08:51:59Z,2026-11-25T08:52:13Z,14,success,workflow_dispatch
+45583761269,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-25T09:15:59Z,2026-11-25T09:16:17Z,18,success,schedule
+45588195932,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-25T09:44:01Z,2026-11-25T09:44:21Z,20,success,schedule
+45589519670,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-25T09:52:21Z,2026-11-25T09:54:38Z,137,success,schedule
+45592321585,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-25T10:09:56Z,2026-11-25T10:11:45Z,109,success,workflow_dispatch
+45593750879,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-25T10:18:41Z,2026-11-25T14:19:26Z,14445,success,workflow_dispatch
+45605813289,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-25T11:35:13Z,2026-11-25T11:36:13Z,60,success,workflow_dispatch
+45605817172,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-25T11:35:15Z,2026-11-25T11:36:26Z,71,success,workflow_dispatch
+45605821652,ducktrader-options,Options Desk,Daily options signals,2026-11-25T11:35:17Z,2026-11-25T11:35:52Z,35,failure,workflow_dispatch
+45613112995,ducktrader-ig-bot,IG Manager,Transcribe voice sample,2026-11-25T12:22:21Z,2026-11-25T12:23:30Z,69,success,workflow_dispatch
+45613491056,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-25T12:24:42Z,2026-11-25T12:27:03Z,141,failure,workflow_dispatch
+45613505016,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-25T12:24:47Z,2026-11-25T13:29:42Z,3895,success,workflow_dispatch
+45619518141,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-25T13:02:11Z,2026-11-25T13:31:19Z,1748,success,workflow_dispatch
+45621282918,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-25T13:12:50Z,2026-11-25T13:13:00Z,10,success,schedule
+45623698746,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-25T13:27:02Z,2026-11-25T13:27:15Z,13,success,schedule
+45628406726,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-25T13:54:45Z,2026-11-25T14:18:03Z,1398,success,workflow_dispatch
+45628423306,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-25T13:54:51Z,2026-11-25T15:03:30Z,4119,success,workflow_dispatch
+45632779741,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-25T14:19:23Z,2026-11-25T18:30:28Z,15065,success,workflow_dispatch
+45675842409,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-25T18:30:25Z,2026-11-25T22:17:17Z,13612,success,workflow_dispatch
+45677795914,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-25T18:41:58Z,2026-11-25T18:42:10Z,12,success,schedule
+45679023273,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-25T18:49:21Z,2026-11-25T18:49:32Z,11,success,schedule
+45683435759,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-25T19:15:46Z,2026-11-25T19:16:13Z,27,success,schedule
+45683502443,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-25T19:16:11Z,2026-11-25T19:16:52Z,41,success,dynamic
+45683900497,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-25T19:18:35Z,2026-11-25T19:19:08Z,33,success,schedule
+45684552270,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-25T19:22:28Z,2026-11-25T19:22:55Z,27,success,schedule
+45687020598,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-25T19:37:25Z,2026-11-25T19:37:47Z,22,success,schedule
+45689590836,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-25T19:53:22Z,2026-11-25T19:53:46Z,24,success,schedule
+45696724123,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-25T20:37:25Z,2026-11-25T20:37:56Z,31,success,schedule
+45710859816,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-25T22:10:03Z,2026-11-25T22:10:27Z,24,success,workflow_dispatch
+45711914013,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-25T22:17:14Z,2026-11-26T02:19:58Z,14564,success,workflow_dispatch
+45712906940,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-25T22:24:06Z,2026-11-25T22:24:24Z,18,success,schedule
+45718605060,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-25T23:05:32Z,2026-11-25T23:06:15Z,43,success,schedule
+45727905198,ducktrader-ig-bot,IG Manager,Daily IG insights,2026-11-26T00:19:25Z,2026-11-26T00:20:36Z,71,success,schedule
+45741689828,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-26T02:19:55Z,2026-11-26T06:31:52Z,15117,success,workflow_dispatch
+45742737092,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-26T02:29:13Z,2026-11-26T02:29:34Z,21,success,schedule
+45745327794,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-26T02:52:55Z,2026-11-26T02:53:56Z,61,success,schedule
+45746742911,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-26T03:06:15Z,2026-11-26T03:06:36Z,21,success,schedule
+45750168021,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-26T03:38:02Z,2026-11-26T03:38:28Z,26,success,schedule
+45750569962,ducktrader-options,Options Desk,Daily options signals,2026-11-26T03:41:57Z,2026-11-26T03:42:35Z,38,failure,schedule
+45752855245,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-26T04:04:21Z,2026-11-26T04:04:40Z,19,success,schedule
+45753289698,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-26T04:08:21Z,2026-11-26T04:08:46Z,25,success,schedule
+45753330078,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-26T04:08:44Z,2026-11-26T04:09:34Z,50,success,dynamic
+45753514246,sg-transit-planner,MRT Planner,Data bot,2026-11-26T04:10:27Z,2026-11-26T04:11:51Z,84,success,schedule
+45753658818,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-26T04:11:50Z,2026-11-26T04:12:38Z,48,success,dynamic
+45759064435,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-26T05:03:19Z,2026-11-26T05:03:37Z,18,success,schedule
+45761098351,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-26T05:21:51Z,2026-11-26T05:22:12Z,21,success,schedule
+45768825464,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-26T06:31:50Z,2026-11-26T10:19:43Z,13673,success,workflow_dispatch
+45780749598,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-26T08:09:07Z,2026-11-26T08:09:32Z,25,success,schedule
+45780801653,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-26T08:09:30Z,2026-11-26T08:10:16Z,46,success,dynamic
+45782618950,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-26T08:22:32Z,2026-11-26T08:22:53Z,21,success,schedule
+45791261633,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-26T09:21:49Z,2026-11-26T09:22:09Z,20,success,schedule
+45792973884,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-26T09:32:52Z,2026-11-26T09:33:47Z,55,success,schedule
+45798718272,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-26T10:09:47Z,2026-11-26T10:10:09Z,22,success,workflow_dispatch
+45800272812,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-26T10:19:39Z,2026-11-26T14:19:36Z,14397,success,workflow_dispatch
+45811456800,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-26T11:32:06Z,2026-11-26T11:32:22Z,16,success,schedule
+45811865657,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-26T11:34:49Z,2026-11-26T11:35:52Z,63,success,workflow_dispatch
+45811869544,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-26T11:34:50Z,2026-11-26T11:35:36Z,46,success,workflow_dispatch
+45811873769,ducktrader-options,Options Desk,Daily options signals,2026-11-26T11:34:52Z,2026-11-26T11:35:28Z,36,failure,workflow_dispatch
+45822558790,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-26T12:44:58Z,2026-11-26T12:45:29Z,31,success,schedule
+45823808767,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-26T12:53:02Z,2026-11-26T12:53:13Z,11,success,schedule
+45825821961,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-26T13:05:50Z,2026-11-26T13:06:01Z,11,success,schedule
+45837850053,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-26T14:19:33Z,2026-11-26T18:31:31Z,15118,success,workflow_dispatch
+45876356357,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-26T18:29:40Z,2026-11-26T18:29:53Z,13,success,schedule
+45876614011,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-26T18:31:29Z,2026-11-26T22:18:51Z,13642,success,workflow_dispatch
+45877322588,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-26T18:36:47Z,2026-11-26T18:37:01Z,14,success,schedule
+45880239536,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-26T18:59:51Z,2026-11-26T19:00:42Z,51,success,schedule
+45880357482,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-26T19:00:41Z,2026-11-26T19:01:30Z,49,success,dynamic
+45880547131,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-26T19:02:06Z,2026-11-26T19:02:35Z,29,success,schedule
+45884179344,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-26T19:30:44Z,2026-11-26T19:31:05Z,21,success,schedule
+45891437868,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-26T20:29:49Z,2026-11-26T20:30:08Z,19,success,schedule
+45891977615,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-26T20:34:06Z,2026-11-26T20:34:23Z,17,success,schedule
+45902962934,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-26T22:09:45Z,2026-11-26T22:10:07Z,22,success,workflow_dispatch
+45903520090,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-26T22:14:44Z,2026-11-26T22:15:06Z,22,success,schedule
+45903965731,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-26T22:18:47Z,2026-11-27T02:19:24Z,14437,success,workflow_dispatch
+45904521478,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-26T22:23:50Z,2026-11-26T22:24:19Z,29,success,schedule
+45908134576,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-26T22:59:02Z,2026-11-26T22:59:33Z,31,success,schedule
+45917538068,ducktrader-ig-bot,IG Manager,Daily IG insights,2026-11-27T00:34:47Z,2026-11-27T00:35:52Z,65,success,schedule
+45927628106,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-27T02:19:21Z,2026-11-27T06:32:56Z,15215,success,workflow_dispatch
+45933162558,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-27T03:16:03Z,2026-11-27T03:16:23Z,20,success,schedule
+45935466259,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-27T03:39:44Z,2026-11-27T03:40:13Z,29,success,schedule
+45935789443,ducktrader-options,Options Desk,Daily options signals,2026-11-27T03:43:10Z,2026-11-27T03:43:50Z,40,failure,schedule
+45937855518,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-27T04:05:14Z,2026-11-27T04:05:36Z,22,success,schedule
+45938715976,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-27T04:13:53Z,2026-11-27T04:14:18Z,25,success,schedule
+45938756951,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-27T04:14:17Z,2026-11-27T04:15:01Z,44,success,dynamic
+45939096697,sg-transit-planner,MRT Planner,Data bot,2026-11-27T04:17:40Z,2026-11-27T04:19:19Z,99,success,schedule
+45939247514,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-27T04:19:18Z,2026-11-27T04:20:00Z,42,success,dynamic
+45943438385,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-27T05:02:52Z,2026-11-27T05:03:08Z,16,success,schedule
+45944826006,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-27T05:16:31Z,2026-11-27T05:16:50Z,19,success,schedule
+45952559064,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-27T06:32:54Z,2026-11-27T10:19:05Z,13571,success,workflow_dispatch
+45953684696,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-27T06:43:28Z,2026-11-27T06:43:40Z,12,success,workflow_dispatch
+45953719107,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-27T06:43:47Z,2026-11-27T06:44:00Z,13,success,workflow_dispatch
+45953747526,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-27T06:44:03Z,2026-11-27T06:44:13Z,10,success,workflow_dispatch
+45953775947,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-27T06:44:18Z,2026-11-27T06:44:29Z,11,success,workflow_dispatch
+45953804562,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-27T06:44:34Z,2026-11-27T06:44:48Z,14,success,workflow_dispatch
+45953838862,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-27T06:44:53Z,2026-11-27T06:45:09Z,16,success,workflow_dispatch
+45953877915,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-27T06:45:13Z,2026-11-27T06:45:24Z,11,success,workflow_dispatch
+45953909579,ducktrader-breadth,Breadth Desk,Save full price history (one-off),2026-11-27T06:45:29Z,2026-11-27T06:45:52Z,23,success,workflow_dispatch
+45964849129,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-27T08:20:04Z,2026-11-27T08:20:26Z,22,success,schedule
+45964896537,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-27T08:20:25Z,2026-11-27T08:21:01Z,36,success,dynamic
+45967140114,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-27T08:37:43Z,2026-11-27T08:38:00Z,17,success,schedule
+45967918094,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-27T08:43:45Z,2026-11-27T08:44:12Z,27,success,schedule
+45971232014,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-27T09:08:38Z,2026-11-27T09:08:57Z,19,success,schedule
+45975015266,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-27T09:35:44Z,2026-11-27T09:36:13Z,29,success,schedule
+45975876423,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-27T09:42:01Z,2026-11-27T09:42:12Z,11,success,schedule
+45979779304,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-27T10:10:01Z,2026-11-27T10:10:23Z,22,success,workflow_dispatch
+45981057993,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-27T10:19:02Z,2026-11-27T14:19:50Z,14448,success,workflow_dispatch
+46001625863,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-27T12:47:41Z,2026-11-27T12:47:56Z,15,success,schedule
+46003874402,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-27T13:03:56Z,2026-11-27T13:04:09Z,13,success,schedule
+46014930958,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-27T14:19:46Z,2026-11-27T18:33:52Z,15246,success,workflow_dispatch
+46048259653,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-27T18:16:49Z,2026-11-27T18:16:59Z,10,success,schedule
+46049400965,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-27T18:25:48Z,2026-11-27T18:25:59Z,11,success,schedule
+46050402503,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-27T18:33:49Z,2026-11-27T22:18:46Z,13497,success,workflow_dispatch
+46053401479,sg-transit-planner,MRT Planner,Crowd snapshots,2026-11-27T18:59:04Z,2026-11-27T18:59:39Z,35,success,schedule
+46053461713,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-27T18:59:37Z,2026-11-27T19:00:18Z,41,success,dynamic
+46053488724,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-27T18:59:52Z,2026-11-27T19:00:28Z,36,success,schedule
+46053749171,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-27T19:01:52Z,2026-11-27T19:02:19Z,27,success,schedule
+46055041757,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-27T19:12:23Z,2026-11-27T19:12:39Z,16,success,schedule
+46056621816,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-27T19:25:41Z,2026-11-27T19:26:02Z,21,success,schedule
+46062448095,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-27T20:16:02Z,2026-11-27T20:16:26Z,24,success,schedule
+46073265194,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-27T21:54:17Z,2026-11-27T21:54:36Z,19,success,schedule
+46074941319,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-27T22:10:10Z,2026-11-27T22:10:33Z,23,success,workflow_dispatch
+46075851520,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-27T22:18:43Z,2026-11-28T02:19:52Z,14469,success,workflow_dispatch
+46078280242,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-27T22:42:44Z,2026-11-27T22:43:18Z,34,success,schedule
+46085701999,ducktrader-ig-bot,IG Manager,Daily IG insights,2026-11-28T00:02:06Z,2026-11-28T00:03:24Z,78,success,schedule
+46095995345,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-28T02:01:29Z,2026-11-28T02:01:54Z,25,success,schedule
+46097005685,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-28T02:13:34Z,2026-11-28T02:14:07Z,33,success,schedule
+46097523188,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-28T02:19:49Z,2026-11-28T06:39:48Z,15599,success,workflow_dispatch
+46100508088,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-28T02:57:04Z,2026-11-28T02:57:25Z,21,success,schedule
+46102417479,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-28T03:20:54Z,2026-11-28T03:21:57Z,63,success,schedule
+46102860080,ducktrader-options,Options Desk,Daily options signals,2026-11-28T03:26:29Z,2026-11-28T03:27:06Z,37,failure,schedule
+46104646794,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-28T03:49:10Z,2026-11-28T03:49:36Z,26,success,schedule
+46105151974,sg-transit-planner,MRT Planner,Data bot,2026-11-28T03:55:49Z,2026-11-28T03:57:04Z,75,success,schedule
+46105240218,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-28T03:57:01Z,2026-11-28T03:57:39Z,38,success,dynamic
+46105630830,ducktrader-options,Options Desk,Weekly P&L scorecard,2026-11-28T04:02:07Z,2026-11-28T04:02:28Z,21,success,schedule
+46108893200,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-28T04:43:58Z,2026-11-28T04:44:14Z,16,success,schedule
+46109678545,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-28T04:54:31Z,2026-11-28T04:54:49Z,18,success,schedule
+46117635388,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-28T06:39:44Z,2026-11-28T11:18:52Z,16748,success,workflow_dispatch
+46123156206,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-28T07:52:06Z,2026-11-28T07:52:21Z,15,success,schedule
+46127575509,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-28T08:49:11Z,2026-11-28T08:49:35Z,24,success,schedule
+46128066296,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-28T08:55:41Z,2026-11-28T08:55:51Z,10,success,schedule
+46133824840,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-28T10:09:35Z,2026-11-28T10:10:01Z,26,success,workflow_dispatch
+46135755164,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-28T10:33:38Z,2026-11-28T10:34:13Z,35,success,schedule
+46137447244,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-28T10:55:39Z,2026-11-28T10:55:55Z,16,success,schedule
+46139281345,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-28T11:18:49Z,2026-11-28T15:18:52Z,14403,success,workflow_dispatch
+46142477437,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-28T12:00:03Z,2026-11-28T12:00:57Z,54,success,schedule
+46143851295,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-28T12:16:45Z,2026-11-28T12:17:39Z,54,success,schedule
+46159198271,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-28T15:18:49Z,2026-11-28T19:17:23Z,14314,success,workflow_dispatch
+46167613811,ducktrader-alerts,Setup Scanner,Mag 7 pattern scan,2026-11-28T16:54:15Z,2026-11-28T16:54:32Z,17,success,schedule
+46168068260,ducktrader-horses,Five Horses,Five Horses alerts,2026-11-28T16:59:43Z,2026-11-28T16:59:56Z,13,success,schedule
+46168257407,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-28T17:01:36Z,2026-11-28T17:02:33Z,57,success,workflow_dispatch
+46168886285,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-28T17:08:34Z,2026-11-28T17:09:29Z,55,success,workflow_dispatch
+46168981757,ducktrader-hne,HNE 天地双剑,HNE watch signals,2026-11-28T17:09:38Z,2026-11-28T17:09:48Z,10,success,schedule
+46170997737,ducktrader-sectors,Sector Rotation,Weekly sector rotation,2026-11-28T17:32:12Z,2026-11-28T17:32:38Z,26,success,schedule
+46174350353,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-28T18:10:01Z,2026-11-28T18:10:20Z,19,success,schedule
+46178706540,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-28T18:58:39Z,2026-11-28T18:59:05Z,26,success,schedule
+46178725432,ducktrader-sectors,Sector Rotation,Weekly sector rotation,2026-11-28T18:58:53Z,2026-11-28T18:59:14Z,21,success,schedule
+46179363940,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-28T19:05:53Z,2026-11-28T19:06:14Z,21,success,schedule
+46179678284,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-28T19:09:25Z,2026-11-28T19:09:46Z,21,success,schedule
+46180274649,ecda-vacancy-map,Preschool Vacancies,pages build and deployment,2026-11-28T19:16:09Z,2026-11-28T19:16:48Z,39,success,dynamic
+46180357658,ecda-vacancy-map,Preschool Vacancies,pages build and deployment,2026-11-28T19:17:07Z,2026-11-28T19:17:44Z,37,success,dynamic
+46180357865,ecda-vacancy-map,Preschool Vacancies,Update ECDA vacancy data,2026-11-28T19:17:07Z,2026-11-28T19:33:57Z,1010,success,push
+46180377023,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-28T19:17:20Z,2026-11-28T23:18:40Z,14480,success,workflow_dispatch
+46181834426,ecda-vacancy-map,Preschool Vacancies,pages build and deployment,2026-11-28T19:33:55Z,2026-11-28T19:34:35Z,40,success,dynamic
+46188520631,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-28T20:50:55Z,2026-11-28T20:51:15Z,20,success,schedule
+46195207187,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-28T22:09:22Z,2026-11-28T22:09:43Z,21,success,workflow_dispatch
+46196910492,ducktrader-ig-bot,IG Manager,Daily IG insights,2026-11-28T22:29:36Z,2026-11-28T22:30:35Z,59,success,schedule
+46200962538,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-28T23:18:36Z,2026-11-29T03:18:55Z,14419,success,workflow_dispatch
+46207595058,ducktrader-200ema,200 EMA Watch,S&P 500 under the 200 EMA,2026-11-29T00:41:24Z,2026-11-29T00:41:51Z,27,success,schedule
+46208359880,ducktrader-breadth,Breadth Desk,S&P 500 breadth alerts,2026-11-29T00:50:57Z,2026-11-29T00:51:16Z,19,success,schedule
+46218140718,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T02:57:24Z,2026-11-29T02:57:43Z,19,success,schedule
+46218633625,sg-transit-planner,MRT Planner,Data bot,2026-11-29T03:03:51Z,2026-11-29T03:05:03Z,72,success,schedule
+46218722147,sg-transit-planner,MRT Planner,pages build and deployment,2026-11-29T03:05:01Z,2026-11-29T03:05:44Z,43,success,dynamic
+46219785823,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-29T03:18:51Z,2026-11-29T07:19:56Z,14465,success,workflow_dispatch
+46222399958,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T03:53:57Z,2026-11-29T03:54:00Z,3,failure,schedule
+46230931325,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-29T05:51:27Z,2026-11-29T05:51:31Z,4,failure,workflow_dispatch
+46231227306,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-29T05:55:45Z,2026-11-29T05:55:49Z,4,failure,workflow_dispatch
+46231453443,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-29T05:59:17Z,2026-11-29T05:59:20Z,3,failure,workflow_dispatch
+46231745196,ducktrader-ig-bot,IG Manager,Narrate Reel,2026-11-29T06:03:04Z,2026-11-29T06:03:08Z,4,failure,workflow_dispatch
+46232607341,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T06:14:47Z,2026-11-29T06:14:50Z,3,failure,push
+46237492579,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-29T07:19:53Z,2026-11-29T11:18:43Z,14330,success,workflow_dispatch
+46243359682,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T08:35:49Z,2026-11-29T08:35:52Z,3,failure,schedule
+46244365547,ducktrader-fpl,FPL Scout,FPL transfer plan,2026-11-29T08:48:48Z,2026-11-29T08:48:51Z,3,failure,schedule
+46244413785,ecda-vacancy-map,Preschool Vacancies,Update ECDA vacancy data,2026-11-29T08:49:24Z,2026-11-29T09:06:13Z,1009,success,schedule
+46250937410,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T10:09:51Z,2026-11-29T10:09:55Z,4,failure,workflow_dispatch
+46256597000,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-29T11:18:39Z,2026-11-29T15:19:58Z,14479,success,workflow_dispatch
+46277799642,ducktrader-flight-bot,Flight Scout,Flight price scan,2026-11-29T15:19:54Z,2026-11-29T19:18:42Z,14328,success,workflow_dispatch
+46296462839,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T18:39:19Z,2026-11-29T18:39:22Z,3,failure,schedule
+46296895448,ecda-vacancy-map,Preschool Vacancies,Update ECDA vacancy data,2026-11-29T18:44:03Z,2026-11-29T19:00:51Z,1008,success,schedule
+46297464363,ducktrader-flight-bot,Flight Scout,Weekly flight report,2026-11-29T18:50:11Z,2026-11-29T18:50:34Z,23,success,schedule
+46301406295,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T19:31:51Z,2026-11-29T19:31:54Z,3,failure,schedule
+46301423781,ducktrader-ig-bot,IG Manager,IG weekly scorecard,2026-11-29T19:32:02Z,2026-11-29T19:32:05Z,3,failure,schedule
+46311073394,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T21:14:59Z,2026-11-29T21:15:03Z,4,failure,schedule
+46316242656,ducktrader-ig-bot,IG Manager,IG post queue,2026-11-29T22:10:07Z,2026-11-29T22:10:12Z,5,failure,workflow_dispatch

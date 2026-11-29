@@ -1,135 +1,144 @@
 {
  "year": 2026,
- "updated_at": "2026-11-22T21:44:40.593Z",
- "total_hours": 145.64,
- "total_runs": 743,
+ "updated_at": "2026-11-29T22:40:25.626Z",
+ "total_hours": 321.46,
+ "total_runs": 1050,
  "note": "share_pct = this bot's hours / all bots' hours. Use it as each bot's slice of the year-end bonus pool.",
  "bots": [
   {
    "rank": 1,
    "repo": "ducktrader-flight-bot",
    "bot": "Flight Scout",
-   "hours": 102.18,
-   "runs": 40,
-   "success_pct": 98,
-   "share_pct": 70.16
+   "hours": 271.05,
+   "runs": 83,
+   "success_pct": 99,
+   "share_pct": 84.32
   },
   {
    "rank": 2,
    "repo": "ducktrader-200ema",
    "bot": "200 EMA Watch",
-   "hours": 26.94,
-   "runs": 92,
+   "hours": 27.13,
+   "runs": 110,
    "success_pct": 98,
-   "share_pct": 18.5
+   "share_pct": 8.44
   },
   {
    "rank": 3,
    "repo": "ducktrader-ig-bot",
    "bot": "IG Manager",
-   "hours": 6.78,
-   "runs": 140,
-   "success_pct": 99,
-   "share_pct": 4.66
+   "hours": 11.32,
+   "runs": 217,
+   "success_pct": 93,
+   "share_pct": 3.52
   },
   {
    "rank": 4,
    "repo": "ducktrader-breadth",
    "bot": "Breadth Desk",
-   "hours": 2.67,
-   "runs": 101,
-   "success_pct": 99,
-   "share_pct": 1.83
+   "hours": 2.94,
+   "runs": 156,
+   "success_pct": 98,
+   "share_pct": 0.92
   },
   {
    "rank": 5,
+   "repo": "sg-transit-planner",
+   "bot": "MRT Planner",
+   "hours": 2.79,
+   "runs": 153,
+   "success_pct": 99,
+   "share_pct": 0.87
+  },
+  {
+   "rank": 6,
    "repo": "ducktrader-drama-bot",
    "bot": "Drama Studio",
    "hours": 2.23,
    "runs": 2,
    "success_pct": 100,
-   "share_pct": 1.53
-  },
-  {
-   "rank": 6,
-   "repo": "sg-transit-planner",
-   "bot": "MRT Planner",
-   "hours": 2.22,
-   "runs": 109,
-   "success_pct": 99,
-   "share_pct": 1.53
+   "share_pct": 0.69
   },
   {
    "rank": 7,
    "repo": "ducktrader-alerts",
    "bot": "Setup Scanner",
-   "hours": 0.86,
-   "runs": 89,
+   "hours": 1,
+   "runs": 107,
    "success_pct": 100,
-   "share_pct": 0.59
+   "share_pct": 0.31
   },
   {
    "rank": 8,
-   "repo": "ducktrader-horses",
-   "bot": "Five Horses",
-   "hours": 0.59,
-   "runs": 51,
-   "success_pct": 96,
-   "share_pct": 0.41
+   "repo": "ecda-vacancy-map",
+   "bot": "Preschool Vacancies",
+   "hours": 0.87,
+   "runs": 6,
+   "success_pct": 100,
+   "share_pct": 0.27
   },
   {
    "rank": 9,
-   "repo": "ducktrader-hne",
-   "bot": "HNE 天地双剑",
-   "hours": 0.46,
-   "runs": 42,
-   "success_pct": 100,
-   "share_pct": 0.32
+   "repo": "ducktrader-horses",
+   "bot": "Five Horses",
+   "hours": 0.69,
+   "runs": 64,
+   "success_pct": 97,
+   "share_pct": 0.21
   },
   {
    "rank": 10,
-   "repo": "ducktrader-fpl",
-   "bot": "FPL Scout",
-   "hours": 0.26,
-   "runs": 21,
+   "repo": "ducktrader-hne",
+   "bot": "HNE 天地双剑",
+   "hours": 0.55,
+   "runs": 55,
    "success_pct": 100,
-   "share_pct": 0.18
+   "share_pct": 0.17
   },
   {
    "rank": 11,
-   "repo": "ducktrader-options",
-   "bot": "Options Desk",
-   "hours": 0.17,
-   "runs": 36,
+   "repo": "ducktrader-fpl",
+   "bot": "FPL Scout",
+   "hours": 0.36,
+   "runs": 30,
    "success_pct": 97,
-   "share_pct": 0.12
+   "share_pct": 0.11
   },
   {
    "rank": 12,
+   "repo": "ducktrader-options",
+   "bot": "Options Desk",
+   "hours": 0.26,
+   "runs": 45,
+   "success_pct": 80,
+   "share_pct": 0.08
+  },
+  {
+   "rank": 13,
    "repo": "ducktrader-cea-champions",
    "bot": "CEA Champions",
    "hours": 0.12,
    "runs": 4,
    "success_pct": 100,
-   "share_pct": 0.08
+   "share_pct": 0.04
   },
   {
-   "rank": 13,
+   "rank": 14,
    "repo": "ducktrader-yields",
    "bot": "Yields Bot",
    "hours": 0.1,
    "runs": 11,
    "success_pct": 73,
-   "share_pct": 0.07
+   "share_pct": 0.03
   },
   {
-   "rank": 14,
+   "rank": 15,
    "repo": "ducktrader-sectors",
    "bot": "Sector Rotation",
-   "hours": 0.04,
-   "runs": 5,
+   "hours": 0.05,
+   "runs": 7,
    "success_pct": 100,
-   "share_pct": 0.03
+   "share_pct": 0.02
   }
  ]
 }

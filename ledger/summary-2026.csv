@@ -1,15 +1,16 @@
 rank,bot,repo,hours,runs,success_pct,share_pct
-1,Flight Scout,ducktrader-flight-bot,102.18,40,98,70.16
-2,200 EMA Watch,ducktrader-200ema,26.94,92,98,18.5
-3,IG Manager,ducktrader-ig-bot,6.78,140,99,4.66
-4,Breadth Desk,ducktrader-breadth,2.67,101,99,1.83
-5,Drama Studio,ducktrader-drama-bot,2.23,2,100,1.53
-6,MRT Planner,sg-transit-planner,2.22,109,99,1.53
-7,Setup Scanner,ducktrader-alerts,0.86,89,100,0.59
-8,Five Horses,ducktrader-horses,0.59,51,96,0.41
-9,HNE 天地双剑,ducktrader-hne,0.46,42,100,0.32
-10,FPL Scout,ducktrader-fpl,0.26,21,100,0.18
-11,Options Desk,ducktrader-options,0.17,36,97,0.12
-12,CEA Champions,ducktrader-cea-champions,0.12,4,100,0.08
-13,Yields Bot,ducktrader-yields,0.1,11,73,0.07
-14,Sector Rotation,ducktrader-sectors,0.04,5,100,0.03
+1,Flight Scout,ducktrader-flight-bot,271.05,83,99,84.32
+2,200 EMA Watch,ducktrader-200ema,27.13,110,98,8.44
+3,IG Manager,ducktrader-ig-bot,11.32,217,93,3.52
+4,Breadth Desk,ducktrader-breadth,2.94,156,98,0.92
+5,MRT Planner,sg-transit-planner,2.79,153,99,0.87
+6,Drama Studio,ducktrader-drama-bot,2.23,2,100,0.69
+7,Setup Scanner,ducktrader-alerts,1,107,100,0.31
+8,Preschool Vacancies,ecda-vacancy-map,0.87,6,100,0.27
+9,Five Horses,ducktrader-horses,0.69,64,97,0.21
+10,HNE 天地双剑,ducktrader-hne,0.55,55,100,0.17
+11,FPL Scout,ducktrader-fpl,0.36,30,97,0.11
+12,Options Desk,ducktrader-options,0.26,45,80,0.08
+13,CEA Champions,ducktrader-cea-champions,0.12,4,100,0.04
+14,Yields Bot,ducktrader-yields,0.1,11,73,0.03
+15,Sector Rotation,ducktrader-sectors,0.05,7,100,0.02
