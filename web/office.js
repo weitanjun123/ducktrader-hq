@@ -65,14 +65,15 @@ function bfs(from, to){
 // ---------- palette & sprites ----------
 const TIES = ["#d4af37","#3fb8c9","#9b6bff","#ff8fb1","#4f8cff","#ff9f43","#3fbf7f","#f4f1ea","#c0e85a","#b07cff","#ffd166","#7ad3ff","#ff6f61","#2ec4b6","#e0aaff","#a0c4ff"];
 const FRONT = [
-  "....KKK.....","...KKKK.....","..YYYYYYYY..",".YYYYYYYYYY.",".YYEYYYYEYY.",".YYYYOOYYYY.",
-  ".YYYOOOOYYY.","..YYYYYYYY..","..KKSTTSKK..",".KKKSTTSKKK.","YKKKKTTKKKKY",".KKKKKKKKKK.","..KKK..KKK..","..OO....OO..",
+  "....YYY.....","...YYYY.....","..YYYYYYYY..",".YYYYYYYYYY.",".YYEYYYYEYY.",".YYYYOOYYYY.",
+  ".YCCOOOOCCY.","..CCCCCCCC..","..KKSTTSKK..",".KKKSTTSKKK.","YKKKKTTKKKKY",".PPPPPPPPPP.","..PPP..PPP..","..NN....NN..",
 ];
 const BACK = [
-  "....KKK.....","...KKKK.....","..YYYYYYYY..",".YYYYYYYYYY.",".YYYYYYYYYY.",".YYYYYYYYYY.",
-  ".YYYYYYYYYY.","..YyyyyyyY..","..KKKKKKKK..",".KKKKKKKKKK.","YKKKKKKKKKKY",".KKKKKKKKKK.",
+  "....YYY.....","...YYYY.....","..YYYYYYYY..",".YYYYYYYYYY.",".YYYYYYYYYY.",".YYYYYYYYYY.",
+  ".YYYYYYYYYY.","..YyyyyyyY..","..KKSSSSKK..",".KKKKKKKKKK.","YKKKKKKKKKKY",".PPPPPPPPPP.",
 ];
-const PCOL = { K:"#141414", Y:"#f2c230", y:"#e0ae22", O:"#f08a24", E:"#000", S:"#f4f1ea", "-":"#7a5a10" };
+// DuckTrader4444 mascot colours (Dec 2026): teal duck, cream face, teal bomber, cream hoodie, black cargos, sneakers
+const PCOL = { K:"#1f5a60", Y:"#2e8b8b", y:"#257272", O:"#f29a3a", E:"#000", S:"#f1e8d6", C:"#f1e8d6", P:"#26282e", N:"#f0e6d6", "-":"#174f50" };
 const SPR = new Map();
 function drawSprite(ctx, rows, x, y, tie, opts={}){
   const key = (rows===BACK?"B":"F")+tie+JSON.stringify(opts);
@@ -84,7 +85,7 @@ function paintSprite(ctx, rows, x, y, tie, opts={}){
   for (let r=0;r<rows.length;r++){
     if (opts.maxRow!=null && r>opts.maxRow) break;
     let row = rows[r];
-    if (opts.walk && r===13) row = opts.walk===1 ? "..OO.....OO." : ".OO....OO...";
+    if (opts.walk && r===13) row = opts.walk===1 ? "..NN.....NN." : ".NN....NN...";
     if (opts.closed && r===4) row = ".YY-YYYY-YY.";
     if (opts.type && r===10) row = opts.type===1 ? ".KKKKKKKKKK." : "YKKKKKKKKKKY";
     for (let c=0;c<12;c++){
